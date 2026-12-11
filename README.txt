@@ -75,3 +75,6 @@ contains previously captured simulation and GDSII screenshots,
 measurements, and verification results. These screenshots do not
 replace the missing source files or implementation artifacts.
 
+8. Git Revision
+Project files commit:
+fa2bab061de96fe3eafa109a8076081e36de84e5
