@@ -1,0 +1,13 @@
+{
+    "DESIGN_NAME": "signal_gen",
+    "VERILOG_FILES": [
+        "dir::signal_gen.v",
+        "dir::ctrl_sg_v6.sv",
+	"dir::latency_reg.v"
+    ],
+    "CLOCK_PERIOD": 20,
+    "CLOCK_PORT": "clk",
+    "SYNTH_PARAMETERS": [
+    "N_DDS=2"
+    ]
+}
